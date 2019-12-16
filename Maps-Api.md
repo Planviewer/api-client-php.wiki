@@ -1,4 +1,4 @@
-Our Maps API library contains all call to create and maintain map viewers as well as some call to export data and geometry.
+Our Maps API library contains all calls to create and maintain map viewers as well as some call to export data and geometry.
 
 The data and/or geometry can be used in your database or GIS software as you see fit of be used to enhanced layers, create new viewers or query data with our Data API.
 
