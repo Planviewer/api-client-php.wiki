@@ -1,7 +1,7 @@
 This repository contains all Planiewers API's.
 * [Maps API](https://github.com/Planviewer/api-client-php/wiki/Maps-Api)
 * [Data API](https://github.com/Planviewer/api-client-php/wiki/Data-API)
-* Product API
+* [Product API](https://github.com/Planviewer/api-client-php/wiki/Product-API)
 
 The API's can be individually integrated into your projects or you can use the planviewer object to have access to all the API's from one object.
 
