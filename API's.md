@@ -1,5 +1,5 @@
 This repository contains all Planiewers API's.
-* Maps API
+* [Maps API](https://github.com/Planviewer/api-client-php/wiki/Maps-Api)
 * Data API
 * Product API
 
